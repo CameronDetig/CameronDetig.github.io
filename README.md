@@ -1,13 +1,13 @@
 # Cameron Detig Portfolio Site
 
-This site showcases projects, experience, education, and skills with a focus on AI/ML technologies.
+This site showcases technical and creative projects, experience, education, and skills.
 
 Take a look! https://camerondetig.github.io/
 
 
 ## Features
   - Featured Projects with development processes
-  - VFX & Animation work (previs reels, animation, rigging, 3D)
+  - Technical and Creative Projects
   - About Me
   - Education
   - Experience
@@ -16,7 +16,7 @@ Take a look! https://camerondetig.github.io/
   - Contact 
 
 
-Cursor was used to help build the structure of the website.
+AI coding tools were used to help build this site.
 
 ### For local testing, run:
 
