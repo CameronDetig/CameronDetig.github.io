@@ -309,6 +309,71 @@ a:hover {
     color: var(--text-soft);
 }
 
+/* AI usage step track (project page heroes). Cells before the current level get
+   .filled, the current one gets .current. */
+.ai-usage {
+    display: grid;
+    gap: 10px;
+    margin-top: 1.75rem;
+    max-width: 640px;
+}
+
+.ai-usage-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.ai-usage-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+}
+
+.ai-usage-step {
+    padding: 7px 8px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.25;
+    background: var(--surface-2);
+    color: var(--text-faint);
+    border: 1px solid var(--border);
+}
+
+.ai-usage-step:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.ai-usage-step:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.ai-usage-step.filled {
+    background: var(--accent-tint);
+    color: var(--tag-text);
+    border-color: rgba(240, 164, 75, 0.3);
+}
+
+.ai-usage-step.current {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+    font-weight: 700;
+}
+
+.ai-usage-desc {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.ai-usage-desc strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
 /* Same fade-in as the home hero (Technical and Creative pages) */
 .page-hero-animated .page-hero-title {
     animation: fadeInUp 0.8s ease;
@@ -443,6 +508,40 @@ a:hover {
 
 .project-card:hover .project-card-overlay {
     opacity: 1;
+}
+
+/* AI usage badge on a project card thumbnail: four ticks, the first N .on */
+.ai-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(12, 11, 10, 0.82);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-soft);
+}
+
+.ai-badge-ticks {
+    display: flex;
+    gap: 2px;
+    width: 26px;
+}
+
+.ai-badge-ticks i {
+    flex: 1;
+    height: 8px;
+    border-radius: 1px;
+    background: var(--border-strong);
+}
+
+.ai-badge-ticks i.on {
+    background: var(--accent);
 }
 
 .view-project {

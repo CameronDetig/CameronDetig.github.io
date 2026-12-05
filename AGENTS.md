@@ -33,3 +33,4 @@ Then open http://localhost:3000/. A server is required (not `file://`) because t
 2. Add images (including a card thumbnail) under `images/technical/<slug>/`.
 3. Add a `.project-card` link to the `.projects-grid` in `technical.html`, with `.tech-tag-small` tags.
 4. If it's a Hugging Face Space, include `scripts/project-iframe.js` after `scripts/main.js`.
+5. Set the AI usage level (1 No AI, 2 Q&A, 3 Assisted, 4 AI native) in two places: the `.ai-usage` step track under the hero subtitle (steps before the level get `.filled`, the level itself `.current`, plus the matching `.ai-usage-desc` sentence), and the `.ai-badge` on the card in `technical.html` (the first N `<i>` in `.ai-badge-ticks` get `.on`).
