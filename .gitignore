@@ -11,3 +11,8 @@
 # Logs
 *.log
 
+
+# Claude Code (personal)
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md

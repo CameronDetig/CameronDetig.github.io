@@ -7,7 +7,7 @@ Take a look! https://camerondetig.github.io/
 
 ## Features
   - Featured Projects with development processes
-  - Technical and Creative Projects
+  - Technical and Creative projects
   - About Me
   - Education
   - Experience
