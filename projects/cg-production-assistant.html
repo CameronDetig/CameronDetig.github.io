@@ -32,7 +32,7 @@
     <section class="page-hero">
         <div class="container">
             <h1 class="page-hero-title">CG Production Data Assistant</h1>
-            <p class="page-hero-subtitle">LLM-Powered chatbot for providing information on CG production assets</p>
+            <p class="page-hero-subtitle">LLM-powered chatbot for providing information on CG production assets</p>
             <div class="ai-usage">
                 <span class="ai-usage-label">AI usage</span>
                 <div class="ai-usage-track" aria-hidden="true">
@@ -54,8 +54,8 @@
             <div class="project-detail-content">
                 <h2 class="project-detail-heading">Project Overview</h2>
                 <p class="project-detail-text">
-                    Assistant running on AWS that utilizes a Lambda backend, langchain, Bedrock LLMs, and PostgreSQL database that includes embedding vectors for similarity search. 
-                    Allows user to search a dataset of CG production assets using natural language queries and image search.
+                    Assistant running on AWS that utilizes a Lambda backend, LangChain, Bedrock LLMs, and a PostgreSQL database that includes embedding vectors for similarity search. 
+                    Allows users to search a dataset of CG production assets using natural language queries and image search.
                 </p>
             </div>
 
@@ -92,7 +92,7 @@
                     Luckily, Blender Studio offers open source assets from all of their 
                     <a href="https://studio.blender.org/films/" target="_blank" rel="noopener noreferrer">short films</a> 
                     dating back to 2006.
-                    This provided a perfect database that could simulate the sort of production environment that a
+                    This provided a perfect database that could simulate the sort of production environment that an
                     animation studio would have.
                     Also, using Blender meant it would be easy to install and use within the data processing container, 
                     as opposed to a DCC like Maya that would require a license.
@@ -124,7 +124,7 @@
                 <p class="project-detail-text">
                     The chatbot agent itself is built using LangGraph, a library for building agentic systems.
                     It allows for the creation of complex execution flows that can route queries to different processes.
-                    This system includes a number nodes to determine the type of query, embed user input, generate SQL,
+                    This system includes a number of nodes to determine the type of query, embed user input, generate SQL,
                     and output the results.
                 </p>
                 <img src="../images/technical/cg-assistant/LangGraph_Diagram.jpg" alt="LangGraph Agent Diagram"
@@ -136,7 +136,7 @@
                     class="diagram-image" style="max-width: 60%; margin: 1rem auto; display: block;">
                 <p class="project-detail-text">
                     I am also working on a Blender addon that provides a frontend for the assistant directly in the UI.
-                    This has all the same functionality of the web frontend, but also allows the user to take a
+                    This has all the same functionality as the web frontend, but also allows the user to take a
                     snapshot render of their active viewport to use in the chatbot for similarity search in the database.
                 </p>
 
@@ -149,7 +149,7 @@
                     <li>To have a UI for the chatbot integrated into Flow Production Tracking (ShotGrid) could make it
                         more convenient to use the assistant, particularly for production staff.</li>
                     <li>Functionality to directly download and open blend files using the Blender addon.</li>
-                    <li>I am interested to try and train an ML model to classify the shot type of film stills like Close up, Medium Shot, etc.
+                    <li>I am interested in trying to train an ML model to classify the shot type of film stills like Close up, Medium Shot, etc.
                         Then this could be added as part of the metadata tags to allow for search based on those parameters.</li>
                     <li>Right now the system is mainly built for archived data. It would be great to add functionality
                         for active shows to scan new files into the database as they are created and remove them as they are deleted. 
@@ -189,7 +189,6 @@
                             rel="noopener noreferrer" class="cta-button cta-button-secondary"><span class="social-icon icon-github"></span>Metadata Extractor Repo</a>
                     </div>
                 </div>
-            </div>
             </div>
 
             <!-- Navigation -->
