@@ -54,21 +54,17 @@
             <div class="project-detail-content">
                 <h2 class="project-detail-heading">Project Overview</h2>
                 <p class="project-detail-text">
-                    This Blender addon enables the extraction of articulated skeletons from volumetric motion capture
-                    data.
-                    Developed as part of an Immersive Media Research Experience for Undergraduates (REU) at Georgia
-                    State University,
-                    the tool is intended for biomedical analysis to identify strenuous movements from recordings of
-                    athletes,
+                    This Blender addon enables the extraction of articulated skeletons from volumetric motion capture data.
+                    Developed as part of an Immersive Media Research Experience for Undergraduates (REU) at Georgia State University,
+                    the tool is intended for biomedical analysis to identify strenuous movements from recordings of athletes,
                     as well as for use in film and animation contexts.
                 </p>
                 <p class="project-detail-text">
-                    The university's 4Dviews volumetric motion capture stage records detailed mesh data, but it
-                    provides no joint rotation information. This add-on fills that gap by locating the joints and
-                    extracting an articulated skeleton from the recordings.
+                    The university's 4Dviews volumetric motion capture stage records detailed mesh data, but provides no joint rotation information. 
+                    This add-on fills that gap by locating the joints and extracting an articulated skeleton from the recordings.
                 </p>
                 <p class="project-detail-text">
-                    The project was mentored by Dr. Zing Yu.
+                    The project was mentored by <a href="https://cas.gsu.edu/profile/ying-zhu/">Dr. Ying Zhu</a>.
                 </p>
             </div>
 
@@ -86,15 +82,6 @@
 
             <!-- Video Demo -->
             <div class="project-embed">
-                <div class="demo-links">
-                    <p class="demo-description">
-                        Watch the demonstration video below, or
-                        <a href="https://vimeo.com/579904746" target="_blank" rel="noopener noreferrer"
-                            class="direct-link">
-                            open it on Vimeo <span class="link-arrow">→</span>
-                        </a>
-                    </p>
-                </div>
                 <div class="video-container">
                     <iframe src="https://player.vimeo.com/video/579904746?h=0&title=0&byline=0&portrait=0"
                         frameborder="0" title="Volumetric Motion Capture Analysis Demo"
@@ -109,12 +96,9 @@
 
                 <h3 class="project-detail-subheading">Volumetric Motion Capture</h3>
                 <p class="project-detail-text">
-                    Traditional motion capture requires the subject to weat a suit with markers distributed across the
-                    body to track movement.
-                    In contrast, volumetric motion capture uses multiple cameras to capture the full 3D volume of a
-                    subject without them having to wear a suit, producing detailed mesh sequences.
-                    This project seeks to leverage the less restrictive nature of volumetric capture to extract movement
-                    data similar to traditional motion capture.
+                    Traditional motion capture requires the subject to wear a suit with markers distributed across the body to track movement.
+                    In contrast, volumetric motion capture records the 3D volume of a subject without them having to wear a suit and produces a detailed mesh sequence.
+                    This project seeks to leverage the less restrictive nature of volumetric capture to extract movement data similar to what traditional motion capture offers.
                 </p>
 
                 <!-- System Diagram -->
@@ -126,26 +110,20 @@
 
                 <h3 class="project-detail-subheading">Skeleton Extraction Process</h3>
                 <p class="project-detail-text">
-                    The tool uses the Iterative Closest Point (ICP) algorithm to align joint markers to the volumetric
-                    mesh data frame by frame.
-                    This allows skeletal motion data to be extracted from markerless capture sessions.
+                    The Iterative Closest Point (ICP) algorithm is used to align joint markers to the volumetric mesh data frame by frame.
                 </p>
                 <ul class="project-feature-list">
-                    <li><strong>ICP Algorithm</strong> - Utilizes Christopher Gearhart's existing <a
-                            href="https://github.com/patmo141/object_alignment">Blender implementation
-                            of ICP</a> for precise mesh alignment</li>
-                    <li><strong>Frame-by-Frame Processing</strong> - Processes mesh sequences to track joint positions
-                        over time</li>
-                    <li><strong>Data Exporter</strong> - Custom exporter allows for data to be saved in the .trc format
-                        required for analysis in OpenSim</li>
+                    <li><strong>ICP Algorithm</strong> - Utilizes Christopher Gearhart's existing 
+                        <a href="https://github.com/patmo141/object_alignment">Blender implementation of ICP</a> 
+                        for precise mesh alignment</li>
+                    <li><strong>Frame-by-Frame Processing</strong> - Processes mesh sequences to track joint positions over time</li>
+                    <li><strong>Data Exporter</strong> - Custom exporter allows for data to be saved in the .trc format required for biomechanical analysis in OpenSim</li>
                 </ul>
 
                 <h3 class="project-detail-subheading">Applications</h3>
                 <ul class="project-feature-list">
-                    <li><strong>Biomedical Analysis</strong> - Identify strenuous movements and help athletes recover
-                        after injury or surgery</li>
-                    <li><strong>Film & Animation</strong> - Extract skeleton data for use in animation
-                        pipelines</li>
+                    <li><strong>Biomedical Analysis</strong> - Identify strenuous movements and help athletes recover after injury or surgery</li>
+                    <li><strong>Film & Animation</strong> - Extract skeleton data for use in animation pipelines</li>
                     <li><strong>Research</strong> - Enable biomechanical studies using volumetric capture data</li>
                 </ul>
             </div>
@@ -156,7 +134,6 @@
                 <div class="project-tech">
                     <span class="tech-tag">Python</span>
                     <span class="tech-tag">Blender</span>
-                    <span class="tech-tag">3D Graphics</span>
                     <span class="tech-tag">Motion Capture</span>
                     <span class="tech-tag">ICP Algorithm</span>
                 </div>
