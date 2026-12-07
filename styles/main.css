@@ -1465,6 +1465,23 @@ a:hover {
     gap: 14px;
 }
 
+/* Contact section: photo and text side by side, centered as a group */
+#contact .about-intro {
+    justify-content: center;
+}
+
+/* Stacked on small screens, where they don't fit side by side */
+@media (max-width: 768px) {
+    #contact .about-intro {
+        align-items: center;
+        text-align: center;
+    }
+
+    #contact .about-actions {
+        justify-content: center;
+    }
+}
+
 /* About: resume */
 .resume-preview {
     background: var(--surface);
