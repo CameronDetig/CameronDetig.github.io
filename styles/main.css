@@ -1435,6 +1435,19 @@ a:hover {
     font-size: 1.25rem;
 }
 
+/* Centered intro text at the top of the home page */
+#about .about-content {
+    margin: 0 auto;
+    text-align: center;
+}
+
+#about .hero-subtitle,
+#about .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+    text-wrap: balance;
+}
+
 .about-intro .section-title {
     margin-bottom: 0.75rem;
     line-height: 1.2;
