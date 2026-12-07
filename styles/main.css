@@ -1406,7 +1406,7 @@ a:hover {
     color: var(--on-accent);
 }
 
-/* About: profile photo + intro */
+/* Home: intro text (top) and profile photo + contact (bottom) */
 .about-intro {
     display: flex;
     gap: 3rem;
@@ -1433,6 +1433,23 @@ a:hover {
 .about-intro .hero-subtitle {
     margin-top: 1.25rem;
     font-size: 1.25rem;
+}
+
+.about-intro .section-title {
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+}
+
+.about-contact-text {
+    font-size: 1.0625rem;
+    color: var(--text-muted);
+    margin-bottom: 1.75rem;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 
 /* About: resume */
