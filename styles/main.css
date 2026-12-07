@@ -875,7 +875,7 @@ a:hover {
 }
 
 .project-feature-list li {
-    padding: 0.75rem 0;
+    padding: 0.25rem 0;
     padding-left: 1.5rem;
     position: relative;
     color: var(--text-muted);
@@ -988,6 +988,10 @@ a:hover {
     border-radius: 14px;
     margin-top: 3rem;
     width: 100%;
+}
+
+.project-embed + .project-detail-content {
+    margin-top: 3rem;
 }
 
 .huggingface-embed {
